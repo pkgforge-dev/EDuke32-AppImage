@@ -14,7 +14,7 @@ get-debloated-pkgs --add-common --prefer-nano gtk2-mini libdecor-mini
 
 echo "Building EDuke32..."
 echo "---------------------------------------------------------------"
-BVER="20260807-10669-ec5824db8"
+BVER="20261211-10676-1ca05156a"
 REPO="http://dukeworld.com/eduke32/synthesis/$BVER/eduke32_src_$BVER.tar.xz"
 wget "$REPO"
 echo $BVER > ~/version
